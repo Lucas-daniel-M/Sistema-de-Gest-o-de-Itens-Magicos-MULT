@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>As Crônicas de Etherya - SGIM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚔️ As Crônicas de Etherya</h1>
+      <p>Sistema de Gestão de Itens Mágicos</p>
+    </header>
+
+    <main>
+      <section class="form-section">
+        <h2>Criar Item Mágico</h2>
+        <form id="itemForm">
+          <input type="text" id="nome" placeholder="Nome do item (ex: Espada do Dragão)" required />
+          <input type="number" id="poder" placeholder="Poder base (1-100)" min="1" max="100" required />
+          <input type="number" id="valor" step="0.01" placeholder="Valor em Ether" required />
+          <select id="raridade">
+            <option value="comum">Comum</option>
+            <option value="raro">Raro</option>
+            <option value="épico">Épico</option>
+            <option value="lendário" selected>Lendário</option>
+          </select>
+          <button type="submit">Forjar Item</button>
+        </form>
+      </section>
+
+      <section class="inventory">
+        <h2>Inventário Mágico</h2>
+        <div id="listaItens"></div>
+      </section>
+
+      <section class="stats">
+        <div>Total de Itens: <strong id="totalItens">0</strong></div>
+        <div>Património Total: <strong id="patrimonio">0 ETH</strong></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
